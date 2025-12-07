@@ -1,0 +1,19 @@
+{
+  "name": "myget",
+  "version": "1.0.7",
+  "description": "",
+  "main": "index.js",
+  "bin": {
+    "myget": "index.js"
+  },
+  "scripts": {
+    "test": "node index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/node": "^18.13.0",
+    "commander": "^10.0.0",
+    "ejs": "^3.1.8"
+  }
+}
